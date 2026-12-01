@@ -14,6 +14,6 @@ Data Science & AI student at Al Hussein Technical University in Amman. I work on
 - On the AI team at GDG on Campus HTU, where I build camera-based games for student events and run workshops.
 - Previously an AI automation intern at Simera (scrapers, n8n workflows, API pipelines).
 
-I use Neovim on CachyOS with Niri. Outside of code I read a lot of web novels and play Deadlock, CS2, and single-player games.
+I use Neovim on CachyOS with Niri. Outside of code I read a lot of web novels and play all sorts of games (both old and new).
 
 [Website](https://mohdtantour.github.io) · [LinkedIn](https://linkedin.com/in/mohdtantour) · mohdtantour@gmail.com

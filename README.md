@@ -1,6 +1,6 @@
 ## Mohammad Tantour
 
-Data Science & AI student at Al Hussein Technical University in Amman. I work on machine learning for biomedical data, mostly on whether models still hold up when patient populations change. Right now I'm learning statistical methods for transferring knowledge from large external cohorts to small local ones, and I'm working toward computational biology.
+Data Science & AI student at Al Hussein Technical University in Jordan. I work on machine learning for biomedical data, mostly on whether models still hold up when patient populations change. Right now I'm learning statistical methods for transferring knowledge from large external cohorts to small local ones, and I'm working toward computational biology.
 
 ### Research
 - [When Attribution Deceives](https://www.biorxiv.org/content/10.64898/2026.11.29.769938v1) (bioRxiv preprint, first author). Predicting immunotherapy response in bladder cancer from tumor gene expression across 3 cohorts (386 patients). Which cohort the patients came from mattered far more than which model was used, and most SHAP explanations flipped direction between cohorts.
